@@ -9,8 +9,8 @@ export const profile = {
   phoneHref: "tel:+918160423252",
   linkedin: "https://www.linkedin.com/in/rmoghariya7",
   github: "https://github.com/rmoghariya7",
-  photo: "/portfolio-new/profile.jpg",
-  resume: "/portfolio-new/Rahul_Moghariya_FullStack_Resume.pdf",
+  photo: "/profile.jpg",
+  resume: "/Rahul_Moghariya_FullStack_Resume.pdf",
   resumeFileName: "Rahul_Moghariya_Resume.pdf",
 };
 
